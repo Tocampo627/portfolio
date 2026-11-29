@@ -66,24 +66,17 @@
 }
 
 
-/* MOBILE */
-/* 
 @media (max-width: 768px) {
-    #about {
-        padding: 5rem 0;
-    }
-
     .about-layout {
         grid-template-columns: 1fr;
-        gap: 2.5rem;
+        gap: 2rem;
     }
 
-    .profile-img,
-    .engineer-note {
-        max-width: 100%;
+    .about-sidebar {
+        align-items: center;
     }
 
     .profile-img {
-        height: 420px;
+        height: auto;
     }
-} */
+}
