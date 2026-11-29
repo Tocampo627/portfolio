@@ -32,11 +32,11 @@ export const techStack: TechGroup[] = [
         name: "HTML",
         logo: techLogo("HTML.svg"),
       },
-      {
-        id: "css",
-        name: "CSS",
-        logo: techLogo("Css.svg"),
-      },
+      // {
+      //   id: "css",
+      //   name: "CSS",
+      //   logo: techLogo("Css.svg"),
+      // },
     ],
   },
 
@@ -111,4 +111,5 @@ export const techStack: TechGroup[] = [
       },
     ],
   },
+
 ];
