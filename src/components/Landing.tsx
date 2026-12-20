@@ -7,8 +7,7 @@ function Landing() {
             <div className="container">
                 <h1>Hello, I'm Tanya.</h1>
 
-                <p>
-                    I am a software engineer focused on building web applications accross the stack, with strong interest in backend systems, APIs, and maintainable architecture.
+                <p> I am a software engineer focused on building web applications across the stack, with strong interest in backend systems, APIs, and maintainable architecture.
                 </p>
 
 

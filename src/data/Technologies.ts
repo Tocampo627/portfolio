@@ -4,6 +4,46 @@ const techLogo = (fileName: string) =>
   `${import.meta.env.BASE_URL}techStack/${fileName}`;
 
 export const techStack: TechGroup[] = [
+    {      category:"Currently Exploring",
+        technologies:[
+            {
+                id: "python",
+                name: "Python",
+                logo: techLogo("python.svg"),
+            },
+            {
+                id: "fastapi",
+                name: "FastAPI",
+                logo: techLogo("fastapi.svg"),
+            },
+            {
+                id: "rag",
+                name: "Rag",
+                logo: techLogo("rag.svg"),
+            },
+            {
+                id: "chromadb",
+                name: "ChromaDB",
+                logo: techLogo("chromadb.svg"),
+            },
+
+            {
+                id: "ollama",
+                name: "Ollama",
+                logo: techLogo("ollama.svg"),
+            },
+            {
+                id: "llm",
+                name: "LLM Integration",
+                logo: techLogo("llm-integration.svg"),
+            },
+            {
+                id: "vectorembeddings",
+                name: "Vector Embeddings",
+                logo: techLogo("vector-databases.svg"),
+            },
+
+        ],},
   {
     category: "Languages",
     technologies: [
